@@ -47,7 +47,49 @@ Modern, responsive website for FRC Team ECHO #9595.
 - Vanilla JavaScript (ES6+)
 - Google Fonts (Orbitron, Inter)
 
-## 📞 Contact
+## � Branch Protection & Contribution Guidelines
+
+**⚠️ IMPORTANT: The `main` branch is protected**
+
+### How to Contribute:
+
+1. **Create a new branch** for your changes:
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+
+2. **Make your changes** and commit them:
+   ```bash
+   git add .
+   git commit -m "Description of your changes"
+   ```
+
+3. **Push your branch** to GitHub:
+   ```bash
+   git push origin feature/your-feature-name
+   ```
+
+4. **Create a Pull Request** on GitHub:
+   - Go to the repository on GitHub
+   - Click "Compare & pull request"
+   - Describe your changes
+   - Request review from code owners (@CivanDogan or @sahinzeynep)
+
+5. **Wait for approval** before merging:
+   - At least one code owner must approve your PR
+   - All conversations must be resolved
+   - Once approved, you can merge your changes
+
+### 🚫 You Cannot:
+- Push directly to the `main` branch
+- Merge without approval from code owners
+- Bypass the pull request process
+
+### 👥 Code Owners:
+- @CivanDogan
+- @sahinzeynep
+
+## �📞 Contact
 
 - **Email:** echoteam9595@outlook.com
 - **Instagram:** [@echo_9595](https://instagram.com/echo_9595)
