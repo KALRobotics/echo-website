@@ -1,0 +1,5 @@
+# CODEOWNERS file
+# These users are the default owners for everything in this repository
+# They will be automatically requested for review when someone opens a pull request
+
+* @CivanDogan @sahinzeynep
