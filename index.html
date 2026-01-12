@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECHO #9595 | Kadıköy Anadolu Lisesi FRC Takımı</title>
+    <meta name="description" content="ECHO #9595 - Kadıköy Anadolu Lisesi FRC Robotik Takımı. Teknolojiyi topluma fayda sağlayan bir güce dönüştürüyoruz.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">ECHO</span>
+                <span class="logo-number">#9595</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Ana Sayfa</a>
+                <a href="#about" class="nav-link">Hakkımızda</a>
+                <a href="#achievements" class="nav-link">Başarılar</a>
+                <a href="#projects" class="nav-link">Projeler</a>
+                <a href="#goals" class="nav-link">Hedefler</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="grid-lines"></div>
+            <div class="floating-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">FRC ROBOTICS TEAM</div>
+            <h1 class="hero-title">
+                <span class="title-echo">ECHO</span>
+                <span class="title-number">#9595</span>
+            </h1>
+            <p class="hero-subtitle">Kadıköy Anadolu Lisesi FRC Takımı</p>
+            <p class="hero-description">
+                Teknolojiyi topluma fayda sağlayan bir güce dönüştüren, 
+                Türkiye'yi ulusal ve uluslararası arenada başarıyla temsil eden bir robotik takımı
+            </p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Bizi Tanıyın</a>
+                <a href="#projects" class="btn btn-secondary">Projelerimiz</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="22">0</span>
+                    <span class="stat-label">Takım Katılımı</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="400">0</span>
+                    <span class="stat-label">Etkinlik Katılımcısı</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="150">0</span>
+                    <span class="stat-label">STEM Eğitimi Öğrencisi</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Biz Kimiz?</span>
+                <h2 class="section-title">Hakkımızda</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-intro">
+                        <strong>ECHO #9595</strong>, Kadıköy Anadolu Lisesi Robotik Kulübü çatısı altında 2023 yılında temeli atılan ve 2025 yılında yeniden kurulan, öğrenciler tarafından oluşturulmuş ve FIRST Robotics Competition kapsamında yarışan bir robotik takımıdır.
+                    </p>
+                    <p>
+                        2018'de kurulmuş, büyük başarılara ve ilklere imza atmış <strong>KAL Robotics #7828</strong> FRC takımının izinde kurulmuştur. Takımımız; mekanik, elektronik ve yazılım, PR, tasarım ve Impact of ECHO departmanlarından oluşur.
+                    </p>
+                    <div class="vision-mission">
+                        <div class="vm-card">
+                            <div class="vm-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 16v-4M12 8h.01"/>
+                                </svg>
+                            </div>
+                            <h3>Vizyonumuz</h3>
+                            <p>Teknolojiyi yalnızca üretmekle kalmayıp, onu topluma fayda sağlayan bir güce dönüştüren; Türkiye'yi ve okulumuzu ulusal ve uluslararası arenada başarıyla temsil eden bir FRC takımı olmak.</p>
+                        </div>
+                        <div class="vm-card">
+                            <div class="vm-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22,4 12,14.01 9,11.01"/>
+                                </svg>
+                            </div>
+                            <h3>Misyonumuz</h3>
+                            <p>Öğrencilere mühendislik, liderlik ve takım çalışması becerileri kazandırmak, STEM alanlarında farkındalık yaratmak, sosyal etki projeleriyle sürdürülebilir fayda sağlamak.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-values">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h4>Takım Çalışması</h4>
+                        <p>Çok disiplinli departmanlarla koordineli çalışma</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                            </svg>
+                        </div>
+                        <h4>İnovasyon</h4>
+                        <p>Yaratıcı mühendislik çözümleri</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h4>Toplumsal Etki</h4>
+                        <p>STEM eğitimi ve sosyal sorumluluk projeleri</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Başarılarımız</span>
+                <h2 class="section-title">FRC Başarıları</h2>
+            </div>
+            <div class="achievements-timeline">
+                <div class="achievement-card featured">
+                    <div class="achievement-year">2020</div>
+                    <div class="achievement-content">
+                        <h3>Bosphorus Regional</h3>
+                        <div class="achievement-badges">
+                            <span class="badge">Çeyrek Final</span>
+                            <span class="badge highlight">Gracious Professionalism Award</span>
+                        </div>
+                        <p class="achievement-note">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                            Türkiye'de FIRST Foundation tarafından $5000 USD hibe alan tek takım
+                        </p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-year">2019</div>
+                    <div class="achievement-content">
+                        <h3>Bosphorus Regional</h3>
+                        <div class="achievement-badges">
+                            <span class="badge">Çeyrek Final</span>
+                            <span class="badge highlight">Innovation in Control Award</span>
+                        </div>
+                        <p class="achievement-note">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                                <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+                            </svg>
+                            FIRST Dean's List Finalist Award
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Projelerimiz</span>
+                <h2 class="section-title">Öne Çıkan Projeler</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card large">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Event Horizon Off-Season w/GameX</h3>
+                    <p>Türkiye'nin en büyük oyun fuarı GameX kapsamında Türkiye'de ilk defa bir FRC takımı tarafından düzenlenen Off-Season etkinliği. <strong>22 takım</strong> katıldı.</p>
+                    <span class="project-tag">İLK</span>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Kick-Off Etkinliği</h3>
+                    <p><strong>400+</strong> kişi ve <strong>22 takımın</strong> katıldığı Türkiye'de ilk defa bir FRC takımı tarafından düzenlenen Kick-Off etkinliği.</p>
+                    <span class="project-tag">İLK</span>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Rookie Booklet Lansmanı</h3>
+                    <p><strong>30+</strong> takım ve <strong>130+</strong> öğrenciyle, rookie yılımızda yaptığımız hatalar ve çözümlerini barındıran içeriğin lansmanı.</p>
+                </div>
+                <div class="project-card highlight">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Mühendisler Engelleri Kaldırır</h3>
+                    <p>Türkan Sabancı Görme Engelliler Ortaokulunda FRC parçaları ve STEM kitleriyle Braille alfabesi ile FLL eğitimi. Ülkemizin ilk tamamen görme engelli robotik takımını kurduk: <strong>Electric Heroes #598</strong></p>
+                    <span class="project-tag special">Sosyal Etki</span>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <h3>STEM Eğitim Maratonu</h3>
+                    <p><strong>5 farklı okul</strong> ve <strong>150+</strong> öğrenciyle gerçekleştirdiğimiz 10 günlük STEM eğitimi maratonu.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10 5.172C10 3.782 8.423 2.679 6.5 3c-2.823.47-4.113 6.006-4 7 .137 1.217 1.5 2.5 3 2.5s2.5-.5 3-2c.5 1.5 1.5 2 3 2s2.863-1.283 3-2.5c.113-.994-1.177-6.53-4-7-1.923-.321-3.5.782-3.5 2.172"/>
+                            <path d="M6.5 15c-1 1-2 4.5-2 6 0 1.5 1.5 2 2.5 2s2.5-.5 2.5-2c0-1.5-1-5-2.5-6zm11 0c-1 1-2 4.5-2 6 0 1.5 1.5 2 2.5 2s2.5-.5 2.5-2c0-1.5-1-5-2.5-6z"/>
+                        </svg>
+                    </div>
+                    <h3>Patiye Kulak Ver</h3>
+                    <p>Pandemide sokaktaki dostlarımızı beslemek için Türkiye'nin dört bir yanındaki FRC takımlarına <strong>500 kg mama</strong> ve 3D yazıcılarımızda ürettiğimiz mama kaplarını ulaştırdık.</p>
+                </div>
+            </div>
+
+            <div class="future-projects">
+                <h3 class="future-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12,6 12,12 16,14"/>
+                    </svg>
+                    Impact of ECHO - Hedeflenen Projeler
+                </h3>
+                <div class="future-grid">
+                    <div class="future-item">
+                        <span class="future-icon">🎧</span>
+                        <p>Görme engelli çocuklar için sesli dergi oluşturumu</p>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">🎙️</span>
+                        <p>Alanında uzman kadın rolmodellerle podcastler ve seminerler</p>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">🎓</span>
+                        <p>Özel gereksinimli çocuklara STEM eğitimleri</p>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">🌱</span>
+                        <p>Ağaç dikme ve atık toplama gibi çevre faaliyetleri</p>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">📚</span>
+                        <p>FRC Miras Projesi - Deneyimlerin aktarıldığı platform</p>
+                    </div>
+                    <div class="future-item">
+                        <span class="future-icon">🎤</span>
+                        <p>FIRST özelinde konferans düzenleme</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="goals" id="goals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hedeflerimiz</span>
+                <h2 class="section-title">Geleceğe Bakış</h2>
+            </div>
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-year">2026</div>
+                    <div class="goal-content">
+                        <h3>FRC İstanbul Regional</h3>
+                        <p>3-5 Mart tarihlerinde Türkiye'de düzenlenecek FRC İstanbul bölgesel yarışmasında robotumuzla başarı elde etmek ve ülkemizi temsilen <strong>ABD Championship'e</strong> davet almak.</p>
+                    </div>
+                    <div class="goal-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="6"/>
+                            <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-year">2027</div>
+                    <div class="goal-content">
+                        <h3>ABD Bölgesel Yarışması</h3>
+                        <p>Doğrudan ABD bölgesel yarışmasına katılarak takımımızı uluslararası arenada duyurmak.</p>
+                    </div>
+                    <div class="goal-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-year">∞</div>
+                    <div class="goal-content">
+                        <h3>Sürdürülebilir Takım</h3>
+                        <p>Impact yani sosyal sorumluluk odaklı projelerle ödül kazanmak ve üzerinden yıllar da geçse bu işi sürdürebilecek bir takım haline gelmek.</p>
+                    </div>
+                    <div class="goal-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">İletişim</span>
+                <h2 class="section-title">Bizimle İletişime Geçin</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:echoteam9595@outlook.com">echoteam9595@outlook.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Instagram</h4>
+                            <a href="https://instagram.com/echo_9595" target="_blank" rel="noopener">@echo_9595</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Kadıköy Anadolu Lisesi</h4>
+                            <p>Robotik Kulübü atölyelerimizde çalışmalarımızı sürdürüyoruz.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <div class="cta-content">
+                        <h3>Bizi Takip Edin</h3>
+                        <p>Projelerimiz, etkinliklerimiz ve yarışma sonuçlarımız hakkında güncel bilgi almak için sosyal medya hesaplarımızı takip edebilirsiniz.</p>
+                        <a href="https://instagram.com/echo_9595" target="_blank" rel="noopener" class="btn btn-instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                            Instagram'da Takip Et
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">ECHO</span>
+                    <span class="logo-number">#9595</span>
+                </div>
+                <p class="footer-tagline">Kadıköy Anadolu Lisesi FRC Takımı</p>
+                <div class="footer-social">
+                    <a href="https://instagram.com/echo_9595" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:echoteam9595@outlook.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ECHO #9595. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
